@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DesertCom SpA | Telecomunicaciones, Seguridad y Domótica</title>
+  <meta name="description" content="Telecomunicaciones, redes, CCTV, seguridad y domótica para hogares, empresas e industrias en Copiapó y el norte de Chile. Conectamos y protegemos el norte.">
+  <meta property="og:title" content="DesertCom SpA">
+  <meta property="og:description" content="Conectamos y protegemos el norte.">
+  <meta property="og:image" content="logo.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+  <link rel="apple-touch-icon" href="favicon-180.png">
+  <link rel="manifest" href="site.webmanifest">
+  <style>
+    :root{
+      --blue:#0b3a7a;
+      --gold:#d4931f;
+      --text:#1f2937;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);line-height:1.6;background:#fff}
+    header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.25rem 1.25rem;position:sticky;top:0;background:#fff;border-bottom:1px solid #eee;z-index:10}
+    header .brand{display:flex;align-items:center;gap:.75rem;font-weight:700;color:var(--blue)}
+    header img{height:40px;width:auto}
+    header nav a{margin:0 .5rem;text-decoration:none;color:#334155;font-weight:600}
+    .btn{display:inline-block;padding:.8rem 1.2rem;border-radius:.6rem;text-decoration:none;font-weight:700}
+    .btn-primary{background:var(--blue);color:#fff}
+    .btn-outline{border:2px solid var(--blue);color:var(--blue)}
+    .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;padding:4rem 1.25rem 2rem;max-width:1100px;margin:0 auto;align-items:center}
+    .hero h1{font-size:clamp(1.8rem,3vw,2.6rem);margin:.25rem 0;color:var(--blue)}
+    .hero p.lead{font-size:1.05rem;color:#475569;margin:0 0 1rem}
+    .tag{display:inline-block;background:rgba(212,147,31,.12);color:var(--gold);font-weight:700;padding:.25rem .6rem;border-radius:999px;font-size:.85rem;border:1px solid rgba(212,147,31,.35)}
+    .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;max-width:1100px;margin:0 auto;padding:1.5rem}
+    .card{border:1px solid #eee;border-radius:1rem;padding:1rem}
+    .card h3{margin:.2rem 0;color:var(--blue)}
+    section h2{text-align:center;color:var(--blue);margin:2.5rem 0 .5rem}
+    .section-sub{text-align:center;color:#64748b;margin:0 0 1rem}
+    .features{max-width:1100px;margin:0 auto;padding:0 1.25rem 2rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+    .feature{background:#f8fafc;border:1px solid #eef2f7;border-radius:1rem;padding:1rem}
+    .cta{text-align:center;padding:2rem 1.25rem;background:linear-gradient(135deg,rgba(11,58,122,.08),rgba(212,147,31,.08));border-top:1px solid #eee;border-bottom:1px solid #eee}
+    footer{padding:1.5rem 1.25rem;text-align:center;color:#64748b}
+    @media(max-width:900px){.hero{grid-template-columns:1fr;gap:1rem;padding:2rem 1rem}header nav{display:none}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="logo.png" alt="DesertCom SpA logo">
+      <span>DesertCom SpA</span>
+    </div>
+    <nav>
+      <a href="#servicios">Servicios</a>
+      <a href="#domotica">Domótica</a>
+      <a href="#seguridad">Seguridad</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="tag">Copiapó • Atacama</span>
+        <h1>Telecomunicaciones, Redes, Seguridad &amp; Domótica</h1>
+        <p class="lead">Instalamos y administramos redes seguras, CCTV profesional e IoT para hogares, empresas e industrias en el norte de Chile. <strong>Conectamos y protegemos el norte.</strong></p>
+        <div style="display:flex;gap:.75rem;flex-wrap:wrap">
+          <a class="btn btn-primary" href="https://wa.me/56920190775" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+          <a class="btn btn-outline" href="mailto:contacto@desertcom.cl">contacto@desertcom.cl</a>
+        </div>
+      </div>
+      <div>
+        <img src="assets/logo.png" alt="DesertCom logo grande" style="max-width:100%;height:auto;display:block;margin:0 auto">
+      </div>
+    </section>
+
+    <section id="servicios">
+      <h2>Servicios Principales</h2>
+      <p class="section-sub">Soluciones integrales para hogares, oficinas e industrias.</p>
+      <div class="card-grid">
+        <div class="card"><h3>Telecomunicaciones &amp; Redes</h3><p>Fibra óptica y cableado estructurado (Cat6/6A), diseño LAN/WAN, routers, switches, balanceo, QoS y VLAN.</p></div>
+        <div class="card" id="seguridad"><h3>Seguridad Electrónica</h3><p>CCTV IP, NVR, control de acceso, perímetros y monitoreo remoto. Integración con plataformas de video y almacenamiento redundante.</p></div>
+        <div class="card"><h3>Admins. &amp; Ciberseguridad</h3><p>Firewalls, VPN corporativas (IPsec/SSL), IDS/IPS, políticas de acceso, respaldo y monitoreo continuo.</p></div>
+        <div class="card" id="domotica"><h3>Domótica &amp; Automatización</h3><p>Control inteligente de iluminación, clima, energía y accesos. IoT con Home Assistant/Node-RED, Modbus/MQTT/KNX.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>¿Por qué DesertCom?</h2>
+      <p class="section-sub">Experiencia técnica en plantas solares y redes industriales aplicada a tu proyecto.</p>
+      <div class="features">
+        <div class="feature"><strong>Diseño a medida</strong><br>Levantamos requerimientos y proponemos arquitectura segura, escalable y eficiente.</div>
+        <div class="feature"><strong>Soporte y mantenimiento</strong><br>Planes preventivos y respuesta rápida en terreno y remoto.</div>
+        <div class="feature"><strong>Seguridad de extremo a extremo</strong><br>Segmentación, cifrado, monitoreo e integración con CCTV/IoT.</div>
+      </div>
+    </section>
+
+    <section class="cta" id="contacto">
+      <h2>Conversemos tu proyecto</h2>
+      <p>Envíanos un mensaje y te contactamos en breve.</p>
+      <p><a class="btn btn-primary" href="mailto:contacto@desertcom.cl">contacto@desertcom.cl</a>   ·   <a class="btn btn-outline" href="https://wa.me/56920190775" target="_blank" rel="noopener">+56 9 2019 0775</a></p>
+      <p>Copiapó, Región de Atacama — Chile</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 DesertCom SpA · Sitio en construcción.
+  </footer>
+</body>
+</html>
